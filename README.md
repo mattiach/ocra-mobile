@@ -17,7 +17,7 @@ and no cloud: your data stays on your own devices.
 
 <hr>
 
-<a href="https://github.com/mattiach/ocra-mobile/releases/download/v4.5.1/ocra.apk">
+<a href="https://github.com/mattiach/ocra-mobile/releases/download/v4.5.2/ocra.apk">
   <img alt="OCRA for Android: download the APK" src="assets/mobile.png">
 </a>
 
